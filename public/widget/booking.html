@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+  <title>Prenota</title>
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/widget/booking.css">
+  <script src="/widget/booking.js" defer></script>
+</head>
+<body>
+  <div class="bk">
+    <header class="bk-header">
+      <button type="button" class="bk-icon-btn" id="bk-back" aria-label="Indietro" hidden>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <img class="bk-logo" id="bk-logo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" width="36" height="36">
+      <div class="bk-title">
+        <strong id="bk-business">Prenota</strong>
+        <span id="bk-step-label">Scegli il servizio</span>
+      </div>
+      <button type="button" class="bk-icon-btn" id="bk-close" aria-label="Chiudi" hidden>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <ol class="bk-steps" id="bk-steps" aria-hidden="true">
+      <li data-for="service">Servizio</li>
+      <li data-for="day">Giorno</li>
+      <li data-for="time">Orario</li>
+      <li data-for="details">Dati</li>
+    </ol>
+
+    <main class="bk-body" id="bk-body" aria-live="polite">
+      <!-- 1. Servizio -->
+      <section class="bk-step" data-step="service">
+        <div class="bk-filters" id="bk-filters" hidden>
+          <input type="search" class="bk-search" id="bk-search" placeholder="Cerca un trattamento…" aria-label="Cerca un servizio" autocomplete="off" hidden>
+          <div class="bk-cats" id="bk-cats" role="group" aria-label="Categorie" hidden></div>
+        </div>
+        <ul class="bk-services" id="bk-services"></ul>
+      </section>
+
+      <!-- 1b. Collaboratore (solo nei negozi che ne hanno più di uno) -->
+      <section class="bk-step" data-step="staff" hidden>
+        <div class="bk-chosen" id="bk-chosen-staff"></div>
+        <ul class="bk-services bk-staff" id="bk-staff"></ul>
+      </section>
+
+      <!-- 2. Giorno -->
+      <section class="bk-step" data-step="day" hidden>
+        <div class="bk-chosen" id="bk-chosen-day"></div>
+        <div class="bk-days" id="bk-days"></div>
+        <p class="bk-empty" id="bk-days-empty" hidden>Nessun giorno disponibile al momento. Riprova più tardi o chiamaci.</p>
+      </section>
+
+      <!-- 3. Orario -->
+      <section class="bk-step" data-step="time" hidden>
+        <div class="bk-chosen" id="bk-chosen-time"></div>
+        <div id="bk-slots"></div>
+        <p class="bk-empty" id="bk-slots-empty" hidden>Questo giorno è al completo. Torna indietro e scegline un altro.</p>
+      </section>
+
+      <!-- 4. Dati -->
+      <section class="bk-step" data-step="details" hidden>
+        <div class="bk-chosen" id="bk-chosen-details"></div>
+        <form id="bk-form" novalidate>
+          <label class="bk-field">
+            <span>Nome e cognome</span>
+            <input name="name" autocomplete="name" required minlength="2" maxlength="80" placeholder="Mario Rossi">
+          </label>
+          <label class="bk-field">
+            <span>Cellulare</span>
+            <input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="+39 333 123 4567">
+          </label>
+          <label class="bk-field" id="bk-email-field" hidden>
+            <span>Email <small>facoltativa: ti mandiamo conferma e promemoria</small></span>
+            <input name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="mario@esempio.it">
+          </label>
+          <label class="bk-field">
+            <span>Note <small>facoltative</small></span>
+            <textarea name="notes" rows="2" maxlength="500" placeholder="Es. prima volta, richieste particolari…"></textarea>
+          </label>
+          <!-- Campo trappola per i bot: invisibile, un utente vero lo lascia vuoto -->
+          <div class="bk-hp" aria-hidden="true"><label>Sito web <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <p class="bk-error" id="bk-form-error" hidden></p>
+          <p class="bk-privacy">Usiamo i tuoi dati solo per gestire l'appuntamento. <a id="bk-privacy-link" href="/privacy" target="_blank" rel="noopener">Informativa privacy</a></p>
+        </form>
+      </section>
+
+      <!-- 5. Riepilogo -->
+      <section class="bk-step" data-step="confirm" hidden>
+        <div class="bk-summary" id="bk-summary"></div>
+        <p class="bk-error" id="bk-confirm-error" hidden></p>
+      </section>
+
+      <!-- 6. Confermato -->
+      <section class="bk-step bk-done" data-step="done" hidden>
+        <div class="bk-check" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="34" height="34"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h2>Ci vediamo presto!</h2>
+        <p id="bk-done-text"></p>
+        <div class="bk-ticket" id="bk-ticket"></div>
+        <p class="bk-done-note" id="bk-done-email" hidden></p>
+        <div class="bk-suggest" id="bk-suggest" hidden></div>
+        <button type="button" class="bk-secondary" id="bk-ics">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          Aggiungi al calendario
+        </button>
+        <a class="bk-link" id="bk-manage" href="#" target="_blank" rel="noopener" hidden>Devi disdire? Apri il link della prenotazione</a>
+        <button type="button" class="bk-link" id="bk-restart">Prenota un altro appuntamento</button>
+      </section>
+
+      <div class="bk-loading" id="bk-loading" hidden><span class="bk-spinner"></span></div>
+    </main>
+
+    <footer class="bk-footer" id="bk-footer" hidden>
+      <button type="button" class="bk-primary" id="bk-next">Continua</button>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1c1917">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Agenda">
+  <title>Agenda</title>
+  <link rel="manifest" href="/admin/manifest.webmanifest">
+  <link rel="icon" href="/img/app-icon-192.png" id="app-favicon">
+  <link rel="apple-touch-icon" href="/img/app-icon-192.png" id="app-touch-icon">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/admin/app.css">
+  <script src="/admin/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <img class="top__logo" id="top-logo" src="/img/app-icon-192.png" alt="" width="34" height="34">
+    <div class="top__text">
+      <strong id="top-shop">Agenda</strong>
+      <span id="top-title">Caricamento…</span>
+    </div>
+    <a class="top__link" id="top-site" href="#" target="_blank" rel="noopener" hidden>Sito ↗</a>
+  </header>
+
+  <main class="view" id="view" tabindex="-1">
+    <div class="loading"><span class="spinner"></span></div>
+  </main>
+
+  <nav class="tabs" aria-label="Sezioni">
+    <a href="#agenda" data-tab="agenda">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+      <span>Agenda</span>
+    </a>
+    <a href="#shop" data-tab="shop">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+      <span>Shop</span><b class="tabs__badge" id="badge-shop" hidden></b>
+    </a>
+    <a href="#clienti" data-tab="clienti">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg>
+      <span>Clienti</span>
+    </a>
+    <a href="#numeri" data-tab="numeri">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>
+      <span>Numeri</span>
+    </a>
+    <a href="#impostazioni" data-tab="impostazioni">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      <span>Impostazioni</span>
+    </a>
+  </nav>
+
+  <!-- Finestra dal basso (dettagli, moduli, conferme) -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet__backdrop" data-close></div>
+    <section class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <header class="sheet__head">
+        <h2 id="sheet-title"></h2>
+        <button type="button" class="sheet__x" data-close aria-label="Chiudi">✕</button>
+      </header>
+      <div class="sheet__body" id="sheet-body"></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

@@ -1,0 +1,999 @@
+{
+ "_nota": "IM Hair Studio, Borgo Santa Maria (Pesaro). Il negozio esiste gia' sulla piattaforma: lo script lo aggiorna. Prezzi e durate sono SEGNAPOSTO: la titolare li corregge dal pannello.",
+ "version": 3,
+ "slug": "im-hair-studio",
+ "name": "IM Hair Studio",
+ "type": "parrucchiere",
+ "ownerUsername": "imhairstudio",
+ "business": {
+  "tagline": "Il tuo salone a Borgo Santa Maria: taglio, colore e cura del cuoio capelluto.",
+  "description": "IM Hair Studio nasce dalla passione di Ida e apre a Borgo Santa Maria nel novembre 2024. Un salone moderno e luminoso dove prenderci cura dei tuoi capelli, dall'analisi del cuoio capelluto al colore, con prodotti professionali.",
+  "address": "Via Monte Cervino, 61122 Borgo Santa Maria, Pesaro (PU)",
+  "phone": "0721 1423003",
+  "primaryColor": "#1b1918",
+  "accentColor": "#c48a6c",
+  "appIcon": "/img/negozi/im-hair-studio/app-icon-512.png",
+  "shop": {
+   "recommendedLabel": "Consigliato da Ida",
+   "brands": [
+    "Davines",
+    "Framesi",
+    "I.C.O.N.",
+    "Nashi Argan"
+   ],
+   "categories": [
+    "Shampoo",
+    "Maschere e balsami",
+    "Oli e sieri",
+    "Styling e finish",
+    "Cura della cute",
+    "Solari"
+   ],
+   "pairings": {
+    "Tagli": [
+     "p34",
+     "p72",
+     "p39"
+    ],
+    "Pieghe": [
+     "p39",
+     "p42",
+     "p40"
+    ],
+    "Colore": [
+     "p25",
+     "p17",
+     "p72"
+    ],
+    "Trattamenti tricologici": [
+     "p11",
+     "p13",
+     "p45"
+    ]
+   }
+  }
+ },
+ "openingHours": {
+  "0": [],
+  "1": [],
+  "2": [
+   {
+    "start": "09:00",
+    "end": "18:00"
+   }
+  ],
+  "3": [
+   {
+    "start": "09:00",
+    "end": "18:00"
+   }
+  ],
+  "4": [
+   {
+    "start": "09:00",
+    "end": "18:00"
+   }
+  ],
+  "5": [
+   {
+    "start": "09:00",
+    "end": "19:00"
+   }
+  ],
+  "6": [
+   {
+    "start": "08:30",
+    "end": "18:30"
+   }
+  ]
+ },
+ "rules": {
+  "slotStepMinutes": 15,
+  "minNoticeMinutes": 120,
+  "maxDaysAhead": 60,
+  "reminderAt": "18:00",
+  "showDuration": false
+ },
+ "services": [
+  {
+   "category": "Tagli",
+   "name": "Taglio donna",
+   "durationMinutes": 60,
+   "price": 35,
+   "description": "Consulenza, shampoo, taglio e piega"
+  },
+  {
+   "category": "Tagli",
+   "name": "Taglio uomo",
+   "durationMinutes": 30,
+   "price": 20,
+   "description": "Shampoo, taglio e styling"
+  },
+  {
+   "category": "Tagli",
+   "name": "Taglio bambini",
+   "durationMinutes": 30,
+   "price": 15,
+   "description": "Fino a 12 anni"
+  },
+  {
+   "category": "Pieghe",
+   "name": "Piega capelli corti",
+   "durationMinutes": 30,
+   "price": 18,
+   "description": "Shampoo e piega"
+  },
+  {
+   "category": "Pieghe",
+   "name": "Piega capelli lunghi",
+   "durationMinutes": 45,
+   "price": 25,
+   "description": "Shampoo e piega, liscia o mossa"
+  },
+  {
+   "category": "Pieghe",
+   "name": "Acconciatura per eventi",
+   "durationMinutes": 60,
+   "price": 45,
+   "description": "Raccolti e semiraccolti per cerimonie"
+  },
+  {
+   "category": "Colore",
+   "name": "Ritocco radici",
+   "durationMinutes": 75,
+   "price": 40,
+   "description": "Colore sulla ricrescita e piega"
+  },
+  {
+   "category": "Colore",
+   "name": "Colore completo",
+   "durationMinutes": 90,
+   "price": 50,
+   "description": "Colore su tutta la lunghezza e piega"
+  },
+  {
+   "category": "Colore",
+   "name": "Schiariture e balayage",
+   "durationMinutes": 150,
+   "price": 90,
+   "description": "Schiariture su misura, tonalizzazione e piega"
+  },
+  {
+   "category": "Colore",
+   "name": "Gloss tonalizzante",
+   "durationMinutes": 30,
+   "price": 20,
+   "description": "Ravviva riflessi e lucentezza"
+  },
+  {
+   "category": "Trattamenti tricologici",
+   "name": "Analisi tricologica",
+   "durationMinutes": 30,
+   "price": 25,
+   "description": "Check-up di cute e capelli e consiglio personalizzato"
+  },
+  {
+   "category": "Trattamenti tricologici",
+   "name": "Trattamento cuoio capelluto",
+   "durationMinutes": 45,
+   "price": 35,
+   "description": "Per cute grassa, secca, sensibile o forfora"
+  },
+  {
+   "category": "Trattamenti tricologici",
+   "name": "Trattamento anticaduta",
+   "durationMinutes": 45,
+   "price": 40,
+   "description": "Trattamento in salone con prodotti professionali"
+  },
+  {
+   "category": "Trattamenti tricologici",
+   "name": "Ricostruzione capelli",
+   "durationMinutes": 30,
+   "price": 25,
+   "description": "Nutrimento profondo per capelli sfibrati"
+  }
+ ],
+ "_notaDemo": "Appuntamenti di esempio (senza email) per mostrare pannello e widget prima del lancio. Per partire davvero: \"enabled\": false e version + 1.",
+ "demo": {
+  "enabled": true,
+  "daysToFill": 14,
+  "fillRatio": 0.35,
+  "profile": "salone"
+ },
+ "_notaShop": "products: caricati solo se il codice non esiste ancora (le modifiche fatte dal pannello restano). shop.pairings = abbinamenti mostrati dopo la prenotazione: categoria o nome del servizio -> codici prodotto.",
+ "products": [
+  {
+   "code": "p01",
+   "name": "Shampoo nourishing (India)",
+   "brand": "I.C.O.N.",
+   "category": "Shampoo",
+   "price": 34.0,
+   "description": "Shampoo nutriente e idratante. Il nutrimento inizia con lo shampoo. Il burro di Murumu e l'endosperma di Cocco nutrono ogni ciocca mentre la nostra miscela di oli esotici, chiodi di Garofano, Argan, Moringa, Girasole e Ambra, protegge e idrata. Applicare il prodotto sui capelli bagnati e risciaquare accuratamente. Per ottenere un miglior risultato, applicare di seguito India conditioner o India conditioning mask.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-shampoo-nourishing-india-i-c-o-n.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p02",
+   "name": "Shampoo cleansing (India)",
+   "brand": "I.C.O.N.",
+   "category": "Shampoo",
+   "price": 34.0,
+   "description": "Shampoo detergente e nutriente. Scoprite la detersione dei capelli in un lussuoso bagno di oli ed estratti. Ricco di frutti di Mauritia, Moringa, Argan, Ambra e Bacopa, lascia i capelli puliti, nutruti e senza stress. applicare il prodotto sui capelli bagnati e risciacquare accuratamente. Per ottenere un miglior risultato, applicare di seguito iìIndia conditioner o India conditioning mask.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-shampoo-cleansing-india-i-c-o-n.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p03",
+   "name": "Supercharged mask (India)",
+   "brand": "I.C.O.N.",
+   "category": "Maschere e balsami",
+   "price": 41.0,
+   "description": "Maschera Super Arricchita, idratante ultra profonda, fornisce vitamine e sostanze nutritive donando brillantezza e setosità. Previene la rottura e ripara i capelli danneggiati.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-supercharged-mask-india-i-c-o-n.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p04",
+   "name": "Dry oil (India)",
+   "brand": "I.C.O.N.",
+   "category": "Oli e sieri",
+   "price": 48.0,
+   "description": "Olio nutriente leggero. Vaporizza questo olio leggero, ricco degli oli nutrienti di Moringa e Argan per proteggere e lisciare i capelli, donando una lucentezza impeccabile al profumo di ambra. Utilizzare su capelli umidi o asciutti. Ideale per capelli fini e grossi",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-dry-oil-india-i-c-o-n.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p05",
+   "name": "Curl cream",
+   "brand": "I.C.O.N.",
+   "category": "Styling e finish",
+   "price": 32.5,
+   "description": "Definisce i ricci. Contiene oli di Moringa e Argan che donano lucentezza; la quinoa rinforza i capelli, l'estratto di semi di girasole li rende maneggevoli e la vitamina B5 nutre ogni ciocca. Applicare sui capelli umidi, modellare e pettinare come desiderato.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-curl-cream.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p06",
+   "name": "Nourishing oil",
+   "brand": "I.C.O.N.",
+   "category": "Oli e sieri",
+   "price": 48.0,
+   "description": "Olio nutriente esotico. Arricchito con oli di Moringa e Argan per riparare e ammorbidire i capelli. Stimola i sensi con la sua fragranza ambrata. Applicare sui capelli umidi, pettinare e pettinare come desiderato. Applicare sui capelli asciutti per lenire le doppie punte.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-nourishing-oil.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p07",
+   "name": "Mousse",
+   "brand": "I.C.O.N.",
+   "category": "Styling e finish",
+   "price": 38.0,
+   "description": "India styling mousse. Modella, sostiene ed esalta la forma dei capelli. Sui capelli ricci, definisce il movimento naturale e mantiene la forma del riccio con una tenuta a lunga durata. Sui capelli lavorati con il phon, dona corpo leggero struttura con effetto memoria, mantenendo i capelli leggeri, fluidi e naturalmente mobili. Offre un supporto flessibile preservando morbidezza e movimento.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-mousse.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p08",
+   "name": "CURE Shampoo",
+   "brand": "I.C.O.N.",
+   "category": "Shampoo",
+   "price": 31.0,
+   "description": "Cure shampoo è uno shampoo riparatore creato per incrementare la crescita di capelli sani. Utilizza vitamine e minerali per nutrire, lisciare e regolare il bilanciamento del PH.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-cure-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p09",
+   "name": "Maschera CURE",
+   "brand": "I.C.O.N.",
+   "category": "Maschere e balsami",
+   "price": 35.0,
+   "description": "Trattamento condizionante. Un trattamento condizionante revitalizzante ricco di vitamine minerali che nutrono e trattano i capelli, proteggendo il colore. Applicare subito dopo lo shampoo e risciacquare abbondantemente",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-maschera-cure.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p10",
+   "name": "CURE Spray",
+   "brand": "I.C.O.N.",
+   "category": "Styling e finish",
+   "price": 34.5,
+   "description": "Conditioner senza risciacquo che dona idratazione e lucentezza ai capelli donando corpo e forza alla struttura dei capelli. Spruzzare sui capelli umidi dopo aver effettuato lo shampoo, pettinare, procedere all’asciugatura.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/i-c-o-n-cure-spray.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p11",
+   "name": "Energizing Shampoo",
+   "brand": "Davines",
+   "category": "Cura della cute",
+   "price": 24.4,
+   "description": "Shampoo rinforzante anticaduta per capelli fragili . Idrata e stimola il cuoio capelluto, per una chioma lucida e revitalizzata. Rinforza i capelli deboli , prevenendone la rottura, e rinvigorisce il cuoio capelluto per favorire nuova crescita. Nutre e ammorbidisce i capelli rendendoli lucidi morbidi e rinfrozando la struttura per uno stelo più spesso, senza appesantirlo o aggredire la cute. La sua azione detergente delicata dona una sensazione di energia e benessere al cuoio capelluto. Senza parabeni e solfati.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-energizing-shampoo.jpg",
+   "available": true,
+   "recommended": true
+  },
+  {
+   "code": "p12",
+   "name": "Energizing Seasonal Superactive",
+   "brand": "Davines",
+   "category": "Cura della cute",
+   "price": 75.9,
+   "description": "Lozione stimolante per cuoio capelluto e capelli fragili, tendenti alla caduta a causa di fattori stagionali e stress. Con microbioticbooster che dona un aspetto più foltoai capelli. MODO D'USO: applicare a capello lavato e tamponato in cute e massaggiare fino a completo assorbimento. Non risciacquare.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-energizing-seasonal-superactive.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p13",
+   "name": "Energizing Overnight Serum",
+   "brand": "Davines",
+   "category": "Cura della cute",
+   "price": 75.9,
+   "description": "Siero notturno densificante per cuoio capelluto e capelli fragili, soggetti a caduta. Con night fortifer, aiuta a migliorare la densità grazie all'ispessimento e la corposità dei capelli, lasciandoli morbidi e idratati. Aiuta a contrastare i segni visibili dell'invecchiamento del cuoio capelluto. Dermatoligicamente testato. MODO D'USO: applicare ogni sera sul cuoio capelluto asciutto o umido e sui capelli tamponati o asciutti. Non risciacquare. Usare 1-2 pipette e 1-2 su lunghezze e punte. Può essere usato ogni sera o a sere alternate",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-energizing-overnight-serum.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p14",
+   "name": "Rebalancing Shampoo",
+   "brand": "Davines",
+   "category": "Cura della cute",
+   "price": 24.4,
+   "description": "Shampoo riequilibrante per problematiche d'eccessiva produzione sebacea. Combatte la cute grassa e mantiene il cuoio capelluto pulito.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-rebalancing-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p15",
+   "name": "Purifying Shampoo",
+   "brand": "Davines",
+   "category": "Cura della cute",
+   "price": 24.4,
+   "description": "Shampoo purificante e antiforfora . Trattamento cosmetico d'urto che porta alla risoluzione dell'inestetismo. Questo profumatissimo shampoo deterge e purifica la cute contrastando l'attacco microbico e creando un ambiente sano e pulito per capelli liberi dalla forfora.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-purifyng-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p16",
+   "name": "Nourishing HAIR Building PAK",
+   "brand": "Davines",
+   "category": "Maschere e balsami",
+   "price": 47.5,
+   "description": "Maschera ristrutturante per capelli danneggiati. Grazie alla cheratina vegetale e al Biacidic Bond Complex, nutre lo stelo rafforzando le fibre e proteggendolo dal danno ossidativo. I capelli sono morbidi e corposi.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-nourishing-hair-building-pak.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p17",
+   "name": "Nourishing Keratin Sealer",
+   "brand": "Davines",
+   "category": "Oli e sieri",
+   "price": 40.5,
+   "description": "Fluido nutriente e protettivo senza risciacquo. Sigilla le cuticole dei capelli, aumentandone la luminosità e la morbidezza. Rinforza la fibra dei capelli, prevenendo la formazione di doppie punte.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-nourishing-keratin-sealer.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p18",
+   "name": "Renewing Shampoo",
+   "brand": "Davines",
+   "category": "Shampoo",
+   "price": 24.4,
+   "description": "Shampoo delicato che aiuta a mantenere lo stato di benessere di cute e capelli, promuovendone la longevità. Il sistema Renewing regala capelli più morbidi, lucenti e corposi.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-renewing-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p19",
+   "name": "Elevating Massage OIL",
+   "brand": "Davines",
+   "category": "Oli e sieri",
+   "price": 51.5,
+   "description": "Olio da massaggio idratante per cuoio capelluto e mani MODO D'USO: applicare uniformemente su tutto il cuoio capelluto a capelli asciutti, prima del kavaggio. Procedere con il massaggio. Emulsionare con acqua e risciacquare. Procedere con lo shampoo e il conditioner appropriati.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-elevating-massage-oil.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p20",
+   "name": "Well-being Shampoo",
+   "brand": "Davines",
+   "category": "Shampoo",
+   "price": 24.4,
+   "description": "Shampoo leggero arricchito con estratti e proteine dalle proprietà idratanti, protettive e antiossidanti. La sua schiuma corposa e ricca deterge senza aggredire nè alterare la struttura dei capelli.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-well-being-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p21",
+   "name": "Well-being Conditioner",
+   "brand": "Davines",
+   "category": "Maschere e balsami",
+   "price": 23.5,
+   "description": "Formulato per districare e idratare i capelli, rendendoli morbidi e setosi. Gli ingredienti attivi selezionati idratano e proteggono la struttura dei cepelli, con proprietà antiossidanti.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-well-being-conditioner.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p22",
+   "name": "Replumping Shampoo",
+   "brand": "Davines",
+   "category": "Shampoo",
+   "price": 24.4,
+   "description": "Shampoo cremoso che deterge delicatamente i capelli privi di elasticità e tono, donando loro un aspetto corposo, idratato e brillante. Idrata i capelli , contribuendo a renderli più spessi e voluminosi, protegge ndoli dai danni e dalla rottura . Ideale per capelli fini e secchi che necessitano di idratazione, maggiore elasticità e un aspetto più voluminoso.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-replumping-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p23",
+   "name": "Replumping Conditioner",
+   "brand": "Davines",
+   "category": "Maschere e balsami",
+   "price": 23.5,
+   "description": "Formulato per districare, compattare e donare nuova elasticità ai capelli. Gli ingredienti attivi selezionati idratano e proteggono la struttura dei capelli.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-replumping-conditioner.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p24",
+   "name": "Replumping HAIR Filler Superactive",
+   "brand": "Davines",
+   "category": "Oli e sieri",
+   "price": 43.1,
+   "description": "Trattamento senza risciacquo. Compatta, tonifica e rimpolpa la struttura dei capelli che risultano corposi e splendenti. Permette alla piega di durare più a lungo con effetto anti-umidità duraturo.4",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-replumping-hair-filler-superactive.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p25",
+   "name": "MINU/Shampoo",
+   "brand": "Davines",
+   "category": "Shampoo",
+   "price": 22.5,
+   "description": "Shampoo illuminante e protettivo per capelli colorati. Questo shampoo delicato ma efficace aiuta a preservare la vivacità e prolunga l'intensità del colore lavaggio dopo lavaggio. La sua nuova funzione chelante rimuove i residui opacizzanti, come i metalli e i minerali presenti nell'acqua dura, che possono compromettere la brillantezza del colore. Con estratto di caffè verde rigenerante certificato, protegge i capelli dallo stress ossidativo che può portare allo sbiadimento del colore. Prova capelli dall'aspetto radioso, lisci come la seta e un colore brillante che dura fino a 4 settimane con l'uso della routine completa.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-minu-shampoo.jpg",
+   "available": true,
+   "recommended": true
+  },
+  {
+   "code": "p26",
+   "name": "MOMO/Shampoo",
+   "brand": "Davines",
+   "category": "Shampoo",
+   "price": 22.5,
+   "description": "Shampoo idratante per capelli secchi o disidratati. Questo detergente delicato migliora l'idratazione dei capelli, lasciandoli morbidi, incredibilmente pettinabili e naturalmente lucenti. La sua formula leggera dona naturale elasticità e movimento, rivitalizzando i capelli spenti. Con estratto di albicocca certificata rigenerativa, contiene polisaccaridi che trattengono l'idratazione e vitamina A per capelli morbidi e nutriti. Idrata i capelli fino a 11 volte di più, rendendoli più sani alla vista e al tatto ad ogni lavaggio.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-momo-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p27",
+   "name": "DEDE/Hair mist",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 32.6,
+   "description": "Balsamo spray delicato senza risciacquo per tutti i tipi di capelli. MODO D'USO: vaporizzare a capelli tamponati dopo lo shampoo. Non risciacquare",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-dede-hair-mist.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p28",
+   "name": "SU/ Shampoo doccia doposole capelli e corpo",
+   "brand": "Davines",
+   "category": "Solari",
+   "price": 22.5,
+   "description": "Detergente idratante doposole per capelli e corpo, indicato per la pelle e i capelli esposti al sole. Questo detergente doppio uso rimuove delicatamente ma efficacemente le impurità, fornendo al contempo l'idratazione essenziale. Con estratto certificato regenerativo di arancia amara, ha un alto contenuto di flavonoidi e antiossidanti, fornendo una protezione efficace e promuovendo la salute dei capelli e della pelle. Per una pelle morbida e rivitalizzata e capelli che mantengono la loro setosità e pettinabilità.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-su.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p29",
+   "name": "SU/tan maximizer",
+   "brand": "Davines",
+   "category": "Solari",
+   "price": 26.4,
+   "description": "Intensifica in modo del tutto naturale il normale processo di pigmentazione della pelle e la prepara all'esposizione al sole. La texture cremosa facilita l'applicazione e si assorbe velocemente.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-su-tan-maximizer.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p30",
+   "name": "SU/Hair mask",
+   "brand": "Davines",
+   "category": "Solari",
+   "price": 25.0,
+   "description": "Maschera nutriente restitutiva dell'idratazione per capelli esposti al sole. MODO D'USO: applicare a capelli tamponati dopo lo shampoo. Lasciare in posa per 5-15 minuti. Poi pettinare e risciacquare. Procedere con l'asciugatura. Sciacquare abbondantemente in caso di contatto con gli occhi.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-su-hair-mask.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p31",
+   "name": "SU/ Olio protettivo nutriente capelli e corpo",
+   "brand": "Davines",
+   "category": "Solari",
+   "price": 25.0,
+   "description": "Latte protettivo senza risciacquo formulato per preservare l'integrità dei capelli durante l'esposizione al sole. Questa formula leggera mantiene i capelli morbidi, lucenti e facili da pettinare anche dopo un'esposizione prolungata al sole, con una sensazione di leggerezza. Con estratto di arancia amara certificata rigenerativa, ha un alto contenuto di flavonoidi e antiossidanti, fornendo una protezione efficace e promuovendo la salute dei capelli. Con protezione UV e protezione dal calore fino a 230 °C (446 °F).",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-su-2.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p32",
+   "name": "SU/ Crema solare idratante viso e corpo SPF 50",
+   "brand": "Davines",
+   "category": "Solari",
+   "price": 30.0,
+   "description": "Crema solare a rapido assorbimento",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-su-3.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p33",
+   "name": "Silkening Shampoo",
+   "brand": "Davines",
+   "category": "Shampoo",
+   "price": 22.6,
+   "description": "Shampoo per capelli biondi, studiato per biondi naturali, decolorati o con meches, che desiderano una chioma luminosa, morbida e dal tono equilibrato. La sua formula delicata deterge in profondità senza appesantire, eliminando residui, impurità e accumuli di minerali dovuti all’acqua dura, spesso responsabili di opacità e riflessi indesiderati. Arricchito con ingredienti nutrienti e pigmenti bilancianti, questo shampoo aiuta a neutralizzare i toni gialli e aranciati, mantenendo il colore freddo e brillante più a lungo. Ideale per un uso frequente, lascia i capelli setosi, idratati e visibilmente più sani.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-silkening-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p34",
+   "name": "OI ALL IN ONE MILK",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 33.1,
+   "description": "Latte spray per capelli idratante e anticrespo . Il nostro trattamento multifunzionale best seller per proteggere, idratare, ammorbidire e rendere i capelli più lucenti, controllando il fastidioso effetto crespo. Doma e districa ogni tipo di capelli, per un aspetto naturalmente brillante. Ideale per capelli medi o fini , offre tutti i benefici di una crema idratante per capelli e la leggerezza di uno spray, per proteggere i tuoi capelli da fonti di calore fino a 230°",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-oi-all-in-one-milk.jpg",
+   "available": true,
+   "recommended": true
+  },
+  {
+   "code": "p35",
+   "name": "OI Shampoo",
+   "brand": "Davines",
+   "category": "Shampoo",
+   "price": 24.7,
+   "description": "Uno shampoo cremoso per tutti i tipi di capelli , studiato per trasformare la cura dei capelli in un momento di puro piacere, lasciandoli irresistibilmente morbidi e lucenti . La sua formula delicata lo rende ideale anche come shampoo per lavaggi frequenti . Arricchito con olio nutriente di Roucou, un prezioso estratto della pianta amazzonica Achiote, noto per la sua alta concentrazione di antiossidanti, beta-carotene e vitamina A, che aiutano a ridurre i danni causati dagli agenti esterni e dai trattamenti, contribuendo a rendere i capelli setosi. Ideale per qualsiasi tipo di capello, in particolare per quelli crespi, danneggiati o anche sani che necessitano di cure extra, la schiuma morbida e vellutata deterge delicatamente, fornendo un'idratazione intensa e aumentando la lucentezza naturale. La texture ricca e districante lascia i capelli setosi, docili al pettine e visibilmente corposi, con un effetto che si percepisce fin dal primo utilizzo. Ogni lavaggio lascia i capelli delicatamente profumati con l'iconica fragranza OI, per un'esperienza aromatica che dura a lungo. I capelli sono coccolati, radiosi e profondamente amati: morbidi, lucenti e pronti a brillare.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-oi-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p36",
+   "name": "Beautiful Things",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 40.7,
+   "description": "Maschera riparatrice e rigenerante senza risciacquo. Protegge i capelli dai danni quotidiani, donando morbidezza, lucentezza e colore duraturo. Fornisce protezione dal calore per uno styling sicuro.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-beautiful-things.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p37",
+   "name": "Shampoo Secco",
+   "brand": "Davines",
+   "category": "Cura della cute",
+   "price": 32.5,
+   "description": "Spray detergente per rinfrescare e pulire i capelli, senza bisogno di acqua. Assorbe il sebo in eccesso, dona corpo immediato ai capelli che risultano vaporosi e profumati.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-shampoo-secco.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p38",
+   "name": "CERA Spray",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 26.4,
+   "description": "Ottieni I risultati di una cera con la leggerezza di uno spray per uno styling semplice e veloce. Ideale per capelli corti e lunghi, dona texture istantanea, definizione ed un finish satinato opaco senza irrigidire o lasciare residui oleosi. Ideale per creare look spettinati e naturali, è un prodotto versatile e con una tenuta flessibile adatto ad ogni tipo di capello.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-cera-spray.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p39",
+   "name": "Spray Lucidante",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 34.2,
+   "description": "Spray areosol lucidante anticrespo, rende i capelli luminosi e dona una texture vellutata. Ideale per il finishing lucido di acconciature e raccolti. Erogazione nebulizzata leggera, facile da applicare.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-spray-lucidante.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p40",
+   "name": "Lacca Forte",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 30.9,
+   "description": "Lacca invisibile con tenuta forte anti-umidità. Ideale per look che richiedono un supporto deciso e duraturo. La nebulizzazione molto fine, quasi impalpabile, la rende facile da applicare e senza residui.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-lacca-forte.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p41",
+   "name": "Lacca Media",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 30.9,
+   "description": "Questa lacca per capelli leggera e senza residui offre una tenuta media e flessibile , ideale per acconciature dall' aspetto naturale che durano tutto il giorno. È una lacca anti umidità perfetta per tutti i tipi di capelli, che doma l'effetto crespo senza appesantire o appiccicare . La sua nebbia sottile è facile da applicare e si spazzola via senza sforzo (è rimodellabile), lasciando i capelli morbidi, lucenti e setosi al tatto. La fragranza offre una freschezza agrumata, bilanciata da note legnose, per un'esperienza olfattiva tonificante.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-lacca-media.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p42",
+   "name": "Spray AL SALE Marino",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 34.2,
+   "description": "Spray al sale marino che dona ai capelli pienezza e corpo con un controllo leggero e un effetto anti-elettrostatico. Spray per capelli con un finishing leggermente opaco, ideale per look spettinati da spiaggia e per capelli effetto mare.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-spray-al-sale-marino.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p43",
+   "name": "CERA Illuminante",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 26.0,
+   "description": "Cera morbida a tenuta leggera per creare un effetto lucido ed elegante sui capelli corti e per i raccolti. Aggiunge lucentezza e consistenza senza appesantire e senza appiccicare i capelli.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-cera-illuminante.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p44",
+   "name": "Gomma Texturizzante Media",
+   "brand": "Davines",
+   "category": "Styling e finish",
+   "price": 26.0,
+   "description": "Gomma a tenuta media ad effetto texturizzante per creare look definiti e rilavorabili, con finishing leggermente opaco. La formula leggera non appesantisce non appiccica e non lascia residui.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/davines-gomma-texturizzante-media.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p45",
+   "name": "Reinforcing Shampoo",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 18.5,
+   "description": "Shampoo rinforzante e coadiuvante nel trattamento anticaduta. Coadiuvante nella prevenzione della caduta dei capelli.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-reinforcing-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p46",
+   "name": "Reinforcing Energizing Spray",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 24.0,
+   "description": "Spray energizzante per cute e capelli fragili che apporta nutrienti benefici alla cute donando densità e corpo ai capelli senza appesantirli. Supporta e prolunga l’azione del rituale anticaduta con un pool di 14 ingredienti funzionali, tra cui Estratto di Cellule Staminali Vegetali, Arginina e Trimetilglicina, Inositolo e Vitamina E e B6, Magnesio, Mentolo, Fitocheratina, Estratti purificanti di Uva Rossa, Zenzero e Incenso. Per ottenere il massimo risultato utilizzalo con Morphosis Reinforcing Shampoo e Morphosis Reinforcing Activator. La fragranza aromatica, agrumata e acquatica si apre con una nota pungente che evolve in rosa e freschezza verde, per culminare in un’aroma persistente di legno e ambra.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-reinforcing-energizing-spray.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p47",
+   "name": "Densifying Shampoo",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 18.5,
+   "description": "Shampoo densificante e coadiuvante nel trattamento anticaduta. Coadiuvante nella prevenzione della caduta dei capelli.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-densifying-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p48",
+   "name": "Densifying Activator",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 72.0,
+   "description": "Siero attivatore anti-caduta densificante per capelli fragili. Coadiuvante nella prevenzione della caduta dei capelli. Contiene: 1 DENSIFYING ACTIVATOR 7 ml (12pz) 1 SHAMPOO DENSIFYING 250ml",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-densifyng-activator.jpg",
+   "available": false,
+   "recommended": false
+  },
+  {
+   "code": "p49",
+   "name": "Scalp Cleansing Shampoo",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 18.5,
+   "description": "Shampoo detergente per la pulizia profonda di tutti i tipi di capelli.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-scalp-cleansing-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p50",
+   "name": "Scalp Destress Shampoo",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 18.5,
+   "description": "Shampoo detergente lenitivo a pH fisiologico, specifico per cute sensibile",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-scalp-destress-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p51",
+   "name": "Scalp Exfoliate",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 22.5,
+   "description": "Scrub esfoliante pre-shampoo per la pulizia profonda del cuoio capelluto",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-scalp-exfoliate.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p52",
+   "name": "Scalp Destress Serum",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 24.0,
+   "description": "Siero per cute sensibile a immediato effetto lenitivo e calmante",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-scalp-destress-serum.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p53",
+   "name": "Purifying Spray",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 23.5,
+   "description": "Spray purificante e rifrescante anti-forfora",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-purifying-spray.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p54",
+   "name": "Balance Shampoo",
+   "brand": "Framesi",
+   "category": "Cura della cute",
+   "price": 18.5,
+   "description": "Shampoo riequilibrante per cute grassa",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-balance-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p55",
+   "name": "Restructure Shampoo",
+   "brand": "Framesi",
+   "category": "Shampoo",
+   "price": 18.5,
+   "description": "Shampoo rivitalizzante ad azione ristrutturante per capelli danneggiati",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-restructure-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p56",
+   "name": "Restructure Hair beauty elixir",
+   "brand": "Framesi",
+   "category": "Maschere e balsami",
+   "price": 51.5,
+   "description": "Maschera intensiva rigenerante e ristrutturante per capelli danneggiati",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-restructure-hair-beauty-elixir.jpg",
+   "available": true,
+   "recommended": true
+  },
+  {
+   "code": "p57",
+   "name": "Sublimisoil Shampoo",
+   "brand": "Framesi",
+   "category": "Shampoo",
+   "price": 18.5,
+   "description": "Shampoo per capelli disidratati e secchi",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-sublimisoil-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p58",
+   "name": "Sublimisoil All day emulsion",
+   "brand": "Framesi",
+   "category": "Oli e sieri",
+   "price": 19.5,
+   "description": "Emulsione per capelli disidratati dall'efficacia immediata",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-sublimisoil-all-day-emulsion.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p59",
+   "name": "Repair Shampoo",
+   "brand": "Framesi",
+   "category": "Shampoo",
+   "price": 18.5,
+   "description": "Shampoo per capelli sfruttati",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-repair-shampoo.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p60",
+   "name": "Repair Plumping mousse leave-in",
+   "brand": "Framesi",
+   "category": "Styling e finish",
+   "price": 25.0,
+   "description": "Condizionante senza risciacquo per capelli sfruttati e sottili",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-repair-plumping-mousse-leave-in.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p61",
+   "name": "For-me 401 GIVE ME BODY Mousse",
+   "brand": "Framesi",
+   "category": "Styling e finish",
+   "price": 17.5,
+   "description": "Mousse volumizzante per styling corposi",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-for-me-401-give-me-body-mousse.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p62",
+   "name": "For-me 302 PUMP ME UP Spray",
+   "brand": "Framesi",
+   "category": "Styling e finish",
+   "price": 34.5,
+   "description": "Spray volumizzante per radici e lunghezze",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-for-me-302-pump-me-up-spray.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p63",
+   "name": "For-me 230 TEXT ME NOW Spray",
+   "brand": "Framesi",
+   "category": "Styling e finish",
+   "price": 33.0,
+   "description": "Spray texturizzante ultraleggero per tutti i tipi di capelli. Vaporizzare sui capelli asciutti prima di terminare lo styling.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-for-me-230-text-me-now-spray.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p64",
+   "name": "For-me 221 MAKE ME WAVY Spray",
+   "brand": "Framesi",
+   "category": "Styling e finish",
+   "price": 20.0,
+   "description": "Spray pre-piastra per styling mossi",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-for-me-221-make-me-wavy-spray.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p65",
+   "name": "Restructure Hair leave-in molecular booster",
+   "brand": "Framesi",
+   "category": "Oli e sieri",
+   "price": 41.5,
+   "description": "Siero ristrutturante anti-rottura",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-restructure-hair-leave-in-molecular-booster.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p66",
+   "name": "KIT Smoothing System HOME",
+   "brand": "Framesi",
+   "category": "Styling e finish",
+   "price": 50.0,
+   "description": "CONTIENE: - 1 CARING SHAMPOO 250 ml - 1 CARING LEAVE-IN",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-kit-smoothing-system-home.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p67",
+   "name": "Smoothing System Caring MASK",
+   "brand": "Framesi",
+   "category": "Maschere e balsami",
+   "price": 29.5,
+   "description": "Maschera disciplante anti-crespo per capelli medi, corposi e trattati",
+   "photo": "/img/negozi/im-hair-studio/prodotti/framesi-smoothing-system-caring-mask.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p68",
+   "name": "Shampoo 200 ml",
+   "brand": "Nashi Argan",
+   "category": "Shampoo",
+   "price": 20.0,
+   "description": "Shampoo idratante arricchito di una combinazione di preziosi elementi naturali di origine biologica (olio di Argan e olio di Lino). Indicato per ogni tipo di capello, deterge delicatamente ripristinando l'ideale idratazione e la naturalr morbidezza. Rispetta e protegge il colore.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/nashi-argan-shampoo-200-ml.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p69",
+   "name": "Conditioner 200 ml",
+   "brand": "Nashi Argan",
+   "category": "Maschere e balsami",
+   "price": 20.0,
+   "description": "Trattamento condizionante idratante con Oli Biologici di Argan e Lino. Indicato per ogni tipo di capello, districa e nutre delicatamente restituendo il naturale benessere. Rispetta e protegge il colore.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/nashi-argan-conditioner-200-ml.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p70",
+   "name": "Instant 150 ml",
+   "brand": "Nashi Argan",
+   "category": "Styling e finish",
+   "price": 20.0,
+   "description": "Maschera idratante spray senza risciacqu, trasforma in un istante tutti i tipi di capelli trasferendo setosità, lucentezza, pettinabilità e disciplina",
+   "photo": "/img/negozi/im-hair-studio/prodotti/nashi-argan-instant-150-ml.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p71",
+   "name": "Deep Infusion",
+   "brand": "Nashi Argan",
+   "category": "Maschere e balsami",
+   "price": 26.0,
+   "description": "Maschera idratante ristrutturante intensiva, con Oli Biologici di Argan e Lino certificati. Ripristina la struttura dei capelli rendendoli morbidi, lucidi e setosi.",
+   "photo": "/img/negozi/im-hair-studio/prodotti/nashi-argan-deep-infusion.jpg",
+   "available": true,
+   "recommended": false
+  },
+  {
+   "code": "p72",
+   "name": "Oil",
+   "brand": "Nashi Argan",
+   "category": "Oli e sieri",
+   "price": 39.0,
+   "description": "Combinazione di preziosi elementi naturali di origine bilogica. Ripara, nutre e illumina in un unico gesto",
+   "photo": "/img/negozi/im-hair-studio/prodotti/nashi-argan-oil.jpg",
+   "available": true,
+   "recommended": true
+  }
+ ]
+}

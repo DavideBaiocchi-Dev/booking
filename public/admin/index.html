@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex">
+  <title>Impostazioni avanzate</title>
+  <link rel="stylesheet" href="/css/fonts.css">
+  <script src="/admin/theme.js"></script>
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script src="/admin/admin.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <img id="business-logo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" width="32" height="32">
+      <strong id="business-name">Gestione</strong>
+    </div>
+    <div class="topbar-right">
+      <span class="role-badge" id="role-badge" hidden>Super admin</span>
+      <span class="muted" id="admin-user"></span>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambia tema">☀</button>
+      <a class="btn" href="/admin" title="Torna all'app semplice">← App</a>
+      <a class="btn btn-ghost" id="view-site" href="/" target="_blank" rel="noopener">Vedi sito</a>
+      <button type="button" class="btn btn-ghost" id="logout">Esci</button>
+    </div>
+  </header>
+
+  <div class="demo-banner" id="demo-banner" hidden>
+    <span><b>Pannello demo</b><span class="db-long"> · prova calendario e prenotazioni: aggiungi, sposta o cancella appuntamenti. Le altre sezioni sono in sola lettura.</span><span class="db-short"> · tocca il calendario per provarlo</span></span>
+    <a href="/s/demo" target="_blank" rel="noopener">Prenota come cliente →</a>
+  </div>
+
+  <!-- Su desktop sono schede in alto, su telefono una barra in basso come in un'app -->
+  <nav class="tabs" role="tablist" aria-label="Sezioni">
+    <button type="button" role="tab" class="tab active" data-tab="calendar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Calendario</span></button>
+    <button type="button" role="tab" class="tab" data-tab="blocks"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg><span>Ferie</span></button>
+    <button type="button" role="tab" class="tab" data-tab="services"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="17.5" r="2.5"/><path d="M8.6 8l11.4 9M8.6 16L20 7"/></svg><span>Servizi</span></button>
+    <button type="button" role="tab" class="tab" data-tab="hours"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Orari</span></button>
+    <button type="button" role="tab" class="tab" data-tab="shop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5l1.5-5h13L20 9.5M4 9.5h16M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0M5.5 12v7.5h13V12M10 19.5v-4h4v4"/></svg><span>Negozio</span></button>
+    <button type="button" role="tab" class="tab" data-tab="platform" id="tab-platform" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg><span>Negozi</span></button>
+  </nav>
+
+  <main class="content">
+    <!-- ============================ CALENDARIO ============================ -->
+    <section class="panel" data-panel="calendar">
+      <div class="toolbar">
+        <div class="cal-nav">
+          <button type="button" class="btn btn-icon" id="cal-prev" aria-label="Precedente">&#8249;</button>
+          <h2 class="cal-label" id="cal-label"></h2>
+          <button type="button" class="btn btn-icon" id="cal-next" aria-label="Successivo">&#8250;</button>
+        </div>
+        <div class="toolbar-actions">
+          <button type="button" class="btn" id="cal-today">Oggi</button>
+          <div class="segmented" role="group" aria-label="Vista">
+            <button type="button" class="view-btn" data-view="day">Giorno</button>
+            <button type="button" class="view-btn" data-view="week">Settimana</button>
+            <button type="button" class="view-btn" data-view="month">Mese</button>
+          </div>
+          <button type="button" class="btn btn-primary fab" id="cal-new" aria-label="Nuova prenotazione"><span class="fab-plus">+</span><span class="fab-text"> Prenotazione</span></button>
+        </div>
+      </div>
+      <div class="staff-chips" id="staff-filter" role="group" aria-label="Mostra le agende di" hidden></div>
+      <div class="stats" id="cal-stats"></div>
+      <div class="calendar-wrap" id="calendar-wrap">
+        <div class="calendar" id="calendar"></div>
+      </div>
+      <div class="month" id="month" hidden></div>
+      <div class="agenda" id="agenda" hidden></div>
+      <div class="legend"><span><i class="lg-online"></i>Prenotata online</span><span><i class="lg-admin"></i>Inserita a mano</span><span id="cal-hint"></span></div>
+    </section>
+
+    <!-- ============================== BLOCCHI ============================= -->
+    <section class="panel" data-panel="blocks" hidden>
+      <form class="card" id="block-form">
+        <h2>Blocca giorni o fasce orarie</h2>
+        <div class="grid-2">
+          <label class="field"><span>Dal</span><input type="date" name="fromDate" required></label>
+          <label class="field"><span>Al <small>(incluso)</small></span><input type="date" name="toDate"></label>
+        </div>
+        <label class="field" id="block-staff-field" hidden><span>Per chi</span><select name="staffId"><option value="">Tutto il negozio</option></select></label>
+        <label class="checkbox"><input type="checkbox" name="allDay" checked> Giornata intera</label>
+        <div class="grid-2" id="block-times" hidden>
+          <label class="field"><span>Dalle</span><input type="time" name="start" step="300"></label>
+          <label class="field"><span>Alle</span><input type="time" name="end" step="300"></label>
+        </div>
+        <label class="field"><span>Motivo <small>(facoltativo)</small></span><input name="reason" maxlength="120" placeholder="Ferie, pausa pranzo, ..."></label>
+        <button type="submit" class="btn btn-primary">Aggiungi blocco</button>
+      </form>
+      <div class="card">
+        <h2>Blocchi in programma</h2>
+        <ul class="list" id="block-list"></ul>
+      </div>
+    </section>
+
+    <!-- ============================== SERVIZI ============================= -->
+    <section class="panel" data-panel="services" hidden>
+      <div class="card">
+        <h2>Collaboratori</h2>
+        <p class="muted small">Se in negozio lavorate in più persone, aggiungi i collaboratori: ognuno ha la sua agenda e due clienti possono prenotare alla stessa ora con persone diverse. Online il cliente sceglie con chi, oppure "chiunque". Senza collaboratori il negozio ha un'agenda unica.</p>
+        <div id="staff-list"></div>
+        <form class="inline-form" id="staff-form">
+          <input name="name" required maxlength="60" placeholder="Nome (es. Marco)" aria-label="Nome del collaboratore">
+          <button type="submit" class="btn btn-primary">Aggiungi</button>
+        </form>
+      </div>
+      <form class="card" id="service-form">
+        <h2>Nuovo servizio</h2>
+        <div class="grid-3">
+          <label class="field"><span>Nome</span><input name="name" required maxlength="80"></label>
+          <label class="field"><span>Durata (min)</span><input name="durationMinutes" type="number" min="5" step="5" value="30" required></label>
+          <label class="field"><span>Prezzo</span><input name="price" type="number" min="0" step="0.5" value="0" required></label>
+        </div>
+        <label class="field"><span>Descrizione <small>(facoltativa)</small></span><input name="description" maxlength="300"></label>
+        <label class="field"><span>Categoria <small>(facoltativa: nel widget i servizi si raggruppano, es. "Massaggi")</small></span><input name="category" maxlength="40" list="service-categories" autocomplete="off"></label>
+        <datalist id="service-categories"></datalist>
+        <p class="muted small">Stesso trattamento in più durate? Chiamali "Massaggio 30 min", "Massaggio 60 min"…: online diventano una sola scheda con le durate da scegliere.</p>
+        <button type="submit" class="btn btn-primary">Aggiungi servizio</button>
+      </form>
+      <div class="card">
+        <h2>Servizi</h2>
+        <div id="service-list"></div>
+      </div>
+    </section>
+
+    <!-- =============================== ORARI ============================== -->
+    <section class="panel" data-panel="hours" hidden>
+      <form class="card" id="hours-form">
+        <h2>Orari di apertura</h2>
+        <p class="muted small">Puoi inserire più fasce nello stesso giorno (es. mattina e pomeriggio). Nessuna fascia = chiuso.</p>
+        <div id="hours-days"></div>
+        <h2 class="mt">Regole di prenotazione online</h2>
+        <div class="grid-3">
+          <label class="field"><span>Intervallo tra gli orari (min)</span><input name="slotStepMinutes" type="number" min="5" max="120" step="5" required></label>
+          <label class="field"><span>Preavviso minimo (min)</span><input name="minNoticeMinutes" type="number" min="0" step="15" required></label>
+          <label class="field"><span>Prenotabile fino a (giorni)</span><input name="maxDaysAhead" type="number" min="1" max="365" required></label>
+        </div>
+        <h2 class="mt">Disdette e promemoria</h2>
+        <div class="grid-2">
+          <label class="field"><span>Il cliente può disdire online fino a (ore prima)</span><input name="cancelNoticeHours" type="number" min="0" max="168" step="1" required></label>
+          <label class="field"><span>Promemoria email al cliente (ore prima, 0 = no)</span><input name="reminderHours" type="number" min="0" max="168" step="1" required></label>
+          <label class="field"><span>Email "Com'è andata?" (minuti dopo la fine, 0 = no)</span><input name="reviewDelayMinutes" type="number" min="0" max="2880" step="15" required></label>
+        </div>
+        <p class="muted small">Il link per disdire, il promemoria e la richiesta di recensione arrivano ai clienti che lasciano l'email prenotando. La richiesta di recensione parte solo se in Negozio hai inserito il link per lasciarla.</p>
+        <button type="submit" class="btn btn-primary">Salva orari</button>
+      </form>
+    </section>
+
+    <!-- =============================== NEGOZIO ============================ -->
+    <section class="panel" data-panel="shop" hidden>
+      <div class="card">
+        <h2>Prenotazioni sul tuo sito</h2>
+        <p class="muted small">Incolla questa riga nel sito, prima di <code>&lt;/body&gt;</code>: compare il pulsante "Prenota" in basso a destra.</p>
+        <div class="code-box"><code id="snippet-float"></code><button type="button" class="btn btn-small" data-copy="snippet-float">Copia</button></div>
+        <p class="muted small">Preferisci usare un tuo pulsante? Aggiungi <code>data-booking-open</code> al pulsante e incolla questa riga:</p>
+        <div class="code-box"><code id="snippet-inline"></code><button type="button" class="btn btn-small" data-copy="snippet-inline">Copia</button></div>
+        <p class="muted small">Non hai un sito? Questa è la tua pagina pronta da condividere (Instagram, WhatsApp, Google):</p>
+        <div class="code-box"><code id="shop-page"></code><button type="button" class="btn btn-small" data-copy="shop-page">Copia</button></div>
+        <a class="btn btn-small" id="shop-page-open" href="#" target="_blank" rel="noopener">Apri la pagina</a>
+      </div>
+
+      <form class="card" id="shop-form" novalidate>
+        <h2>Dati del negozio</h2>
+        <label class="field"><span>Nome</span><input name="name" maxlength="80" required></label>
+        <label class="field"><span>Slogan <small>(una riga sotto il nome)</small></span><input name="tagline" maxlength="140"></label>
+        <label class="field"><span>Descrizione <small>(sezione "Chi siamo")</small></span><textarea name="description" rows="4" maxlength="1200"></textarea></label>
+        <div class="grid-2">
+          <label class="field"><span>Indirizzo</span><input name="address" maxlength="160"></label>
+          <label class="field"><span>Telefono</span><input name="phone" type="tel" maxlength="30"></label>
+          <label class="field"><span>Email</span><input name="email" type="email" maxlength="120"></label>
+          <label class="field"><span>Instagram <small>(link)</small></span><input name="instagram" maxlength="120" placeholder="https://instagram.com/…"></label>
+        </div>
+
+        <h2 class="mt">Avvisi</h2>
+        <label class="field"><span>Email per gli avvisi <small>(ricevi un'email a ogni prenotazione online; vuoto = nessun avviso)</small></span><input name="notifyEmail" type="email" maxlength="120" placeholder="tuonome@gmail.com" autocomplete="email"></label>
+        <p class="muted small" id="notify-warning" hidden>L'invio delle email non è ancora attivo sul server: l'indirizzo viene salvato e gli avvisi partiranno appena sarà configurato.</p>
+
+        <h2 class="mt">Recensioni Google</h2>
+        <p class="muted small">Valutazione e numero di recensioni compaiono sulla tua pagina (copiali dalla tua scheda Google e aggiornali ogni tanto). Con il link "per lasciare una recensione", dopo ogni appuntamento il cliente riceve un'email "Com'è andata?" con il pulsante per recensirti: lo trovi nel tuo Profilo dell'attività su Google, alla voce "Chiedi recensioni".</p>
+        <div class="grid-2">
+          <label class="field"><span>Valutazione <small>(es. 4,8)</small></span><input name="reviewRating" type="number" min="0" max="5" step="0.1" inputmode="decimal"></label>
+          <label class="field"><span>Numero di recensioni</span><input name="reviewCount" type="number" min="0" step="1" inputmode="numeric"></label>
+          <label class="field"><span>Link per leggere le recensioni</span><input name="reviewUrl" type="url" maxlength="500" placeholder="https://maps.app.goo.gl/…"></label>
+          <label class="field"><span>Link per lasciare una recensione</span><input name="reviewWriteUrl" type="url" maxlength="500" placeholder="https://g.page/r/…/review"></label>
+        </div>
+        <label class="field"><span>Oppure: Place ID della scheda Google <small>(il link per recensire si crea da solo; trovalo gratis con il <a href="https://developers.google.com/maps/documentation/places/web-service/place-id" target="_blank" rel="noopener">Place ID Finder di Google</a>)</small></span><input name="placeId" maxlength="300" placeholder="ChIJ…"></label>
+
+        <h3 class="sub">Recensioni da mostrare sul sito <small class="muted">(fino a 8: copia le più belle dalla tua scheda Google)</small></h3>
+        <div id="review-fields"></div>
+        <button type="button" class="btn btn-small" id="review-add">+ Aggiungi recensione</button>
+
+        <h2 class="mt">Aspetto</h2>
+        <div class="grid-2">
+          <label class="field color-field"><span>Colore principale</span><input type="color" name="primaryColor"></label>
+          <label class="field color-field"><span>Colore pulsanti</span><input type="color" name="accentColor"></label>
+        </div>
+        <div class="img-fields">
+          <div class="img-field" data-img="logo"><span class="img-label">Logo</span><div class="img-preview"></div>
+            <div class="img-actions"><label class="btn btn-small">Carica<input type="file" accept="image/png,image/jpeg,image/webp" hidden></label><button type="button" class="btn btn-small btn-ghost img-remove">Rimuovi</button></div></div>
+          <div class="img-field" data-img="heroImage"><span class="img-label">Foto principale</span><div class="img-preview"></div>
+            <div class="img-actions"><label class="btn btn-small">Carica<input type="file" accept="image/png,image/jpeg,image/webp" hidden></label><button type="button" class="btn btn-small btn-ghost img-remove">Rimuovi</button></div></div>
+          <div class="img-field" data-img="aboutImage"><span class="img-label">Foto "Chi siamo"</span><div class="img-preview"></div>
+            <div class="img-actions"><label class="btn btn-small">Carica<input type="file" accept="image/png,image/jpeg,image/webp" hidden></label><button type="button" class="btn btn-small btn-ghost img-remove">Rimuovi</button></div></div>
+        </div>
+        <label class="field"><span>Titolo sezione "Chi siamo"</span><input name="aboutTitle" maxlength="80" placeholder="Es. Una bottega, non una catena"></label>
+
+        <h3 class="sub">Punti di forza <small class="muted">(fino a 3)</small></h3>
+        <div id="highlights-fields"></div>
+
+        <h3 class="sub">Galleria <small class="muted">(fino a 12 foto)</small></h3>
+        <div class="gallery-edit" id="gallery-edit"></div>
+        <label class="btn btn-small">+ Aggiungi foto<input type="file" id="gallery-add" accept="image/png,image/jpeg,image/webp" multiple hidden></label>
+
+        <h3 class="sub">Il team <small class="muted">(compare nella home e in "Chi siamo"; foto verticali, fino a 12 persone)</small></h3>
+        <div id="team-fields"></div>
+        <button type="button" class="btn btn-small" id="team-add">+ Aggiungi persona</button>
+
+        <h3 class="sub">I prodotti che usiamo <small class="muted">(un marchio per riga)</small></h3>
+        <label class="field"><span class="sr-only">Marchi</span><textarea name="brands" rows="4" placeholder="Davines&#10;Wella Professionals"></textarea></label>
+
+        <div class="form-save"><button type="submit" class="btn btn-primary">Salva modifiche</button></div>
+      </form>
+
+      <form class="card" id="password-form" novalidate>
+        <h2>La tua password</h2>
+        <p class="muted small">Cambiandola, gli altri dispositivi collegati con questo account vengono scollegati.</p>
+        <div class="grid-3">
+          <label class="field"><span>Password attuale</span><input name="current" type="password" autocomplete="current-password" required></label>
+          <label class="field"><span>Nuova password <small>(almeno 8 caratteri)</small></span><input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+          <label class="field"><span>Ripeti la nuova</span><input name="repeat" type="password" autocomplete="new-password" minlength="8" required></label>
+        </div>
+        <button type="submit" class="btn btn-primary">Cambia password</button>
+      </form>
+    </section>
+
+    <!-- ================================ NEGOZI ============================ -->
+    <section class="panel" data-panel="platform" hidden>
+      <form class="card" id="newshop-form" novalidate>
+        <h2>Nuovo negozio</h2>
+        <div class="grid-2">
+          <label class="field"><span>Nome dell'attività</span><input name="name" required maxlength="80" placeholder="Barberia Mario"></label>
+          <label class="field"><span>Tipo</span><select name="type" id="newshop-type"></select></label>
+          <label class="field"><span>Codice negozio <small>(per il widget, non si cambia)</small></span><input name="slug" maxlength="40" placeholder="barberia-mario"></label>
+          <label class="field"><span>Username del titolare <small>(facoltativo)</small></span><input name="ownerUsername" maxlength="40" placeholder="uguale al codice"></label>
+        </div>
+        <p class="error" id="newshop-error" hidden></p>
+        <button type="submit" class="btn btn-primary">Crea negozio</button>
+        <div class="created" id="newshop-result" hidden></div>
+      </form>
+      <div class="card">
+        <h2>Negozi</h2>
+        <div id="shop-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== MODALE PRENOTAZIONE ===================== -->
+  <dialog id="booking-dialog" class="dialog">
+    <form id="booking-form" novalidate>
+      <div class="dialog-head">
+        <h2 id="booking-dialog-title">Nuova prenotazione</h2>
+        <button type="button" class="dialog-x" id="booking-x" aria-label="Chiudi">×</button>
+      </div>
+      <!-- Scheda del cliente (solo per un appuntamento esistente): chi, quando, contatti rapidi -->
+      <div class="booking-summary" id="booking-summary" hidden>
+        <div class="bs-top"><span class="bs-when" id="bs-when"></span><span class="bs-source" id="bs-source"></span></div>
+        <div class="bs-name" id="bs-name"></div>
+        <div class="bs-service" id="bs-service"></div>
+        <div class="bs-notes" id="bs-notes" hidden></div>
+        <div class="bs-actions">
+          <a class="bs-btn" id="bs-call" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Chiama</a>
+          <a class="bs-btn bs-wa" id="bs-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12s-.64.8-.79.97c-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.71-1.33a.45.45 0 0 0-.02-.42c-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.9 4.9 0 0 0 1.02 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.69 2.23.75 3.03.63.49-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>WhatsApp</a>
+          <a class="bs-btn" id="bs-mail" href="#" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7v.3l8 5.1 8-5.1V7z"/></svg>Email</a>
+        </div>
+      </div>
+      <p class="bs-edit-title" id="bs-edit-title" hidden>Sposta o modifica</p>
+      <label class="field"><span>Servizio</span><select name="serviceId" required></select></label>
+      <label class="field" id="booking-staff-field" hidden><span>Con</span><select name="staffId"></select></label>
+      <div class="grid-2">
+        <label class="field"><span>Giorno</span><input type="date" name="date" required></label>
+        <label class="field"><span>Ora</span><input type="time" name="time" step="300" required></label>
+      </div>
+      <label class="field"><span>Nome cliente</span><input name="name" required maxlength="80"></label>
+      <div class="grid-2">
+        <label class="field"><span>Telefono</span><input name="phone" type="tel" required maxlength="20"></label>
+        <label class="field"><span>Email <small>(facoltativa)</small></span><input name="email" type="email" maxlength="120"></label>
+      </div>
+      <label class="field"><span>Note</span><textarea name="notes" rows="2" maxlength="500"></textarea></label>
+      <p class="muted small" id="booking-meta"></p>
+      <p class="error" id="booking-error" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-danger" id="booking-cancel" hidden>Cancella prenotazione</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn" id="booking-close">Chiudi</button>
+        <button type="submit" class="btn btn-primary" id="booking-save">Salva</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
